@@ -1,0 +1,1 @@
+I renamed every variable to data2 because naming things is the hardest problem in computer science, so I solved it permanently by removing the names.
